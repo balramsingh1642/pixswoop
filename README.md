@@ -1,17 +1,35 @@
-# PixSwoop
+# PixSwoop — Chrome Extension Website
 
-**PixSwoop** is a fast, lightweight Chrome extension that lets you extract and copy text or data from any image or file open in your browser—straight to your clipboard.
+Official static website and policy pages for the **PixSwoop** Chrome extension, built with zero frameworks or build steps for direct hosting on GitHub Pages.
 
-Whether you are working on live web pages or reviewing local files (`file://`), PixSwoop works seamlessly both **online and completely offline**. Designed to eliminate manual retyping from screenshots, scanned documents, and browser-opened files, it turns static visuals into ready-to-paste text in seconds.
+- **Live Site:** `https://[GITHUB_USERNAME].github.io/pixswoop/`
+- **Chrome Web Store:** `[CHROME_WEB_STORE_URL]`
+- **Support:** `[SUPPORT_EMAIL]`
 
-### Key Features
-* **Works Offline & Online:** Perform reliable OCR and data extraction without needing an active internet connection.
-* **Instant Clipboard Copy:** Capture text from images or files and paste it immediately into any app, document, or spreadsheet.
-* **Local File Support:** Extract data from local images and files opened directly in Chrome (enable *"Allow access to file URLs"* in `chrome://extensions`).
-* **Privacy-First Processing:** All extraction runs locally inside your browser. Your copied images, files, and text are never uploaded or stored on any external server.
+## Overview
 
-### Free Trial & Licensing
-PixSwoop includes a free trial with full access to core features right out of the box. After the trial period ends, you can register and purchase a license to continue using the extension.
+**PixSwoop** is a fast, privacy-first Chrome extension that extracts and copies text from images, scanned PDFs, local `file://` files, and browser windows straight to your clipboard — working both **online and 100% offline**.
 
-### Privacy Policy
-View our full privacy policy here: [Privacy Policy](./privacy-policy.html)
+- **100% Local Extraction:** All image/file OCR executes directly inside your browser via bundled WebAssembly. Zero screenshots, files, or copied text ever leave your device.
+- **Local `file://` Support:** Supports downloaded PDFs and images once *Allow access to file URLs* is toggled on inside `chrome://extensions`.
+- **Free Trial & Licensing:** Includes a [TRIAL_DAYS]-day free trial out of the box with optional paid license upgrades verified over HTTPS.
+
+## Files Included (GitHub Pages Root)
+
+- `index.html` — Responsive landing page (`#features`, `#how-to-use`, `#pricing`, `#faq`)
+- `privacy-policy.html` — Chrome Web Store compliant privacy disclosure
+- `terms.html` — Terms of Service
+- `404.html` — Custom fallback page
+- `icons/` — Favicons and brand assets (`icon16.png`, `icon32.png`, `icon48.png`, `icon128.png`)
+- `.nojekyll` — Ensures GitHub Pages serves all static files directly without Jekyll processing
+
+## Quick Deployment to GitHub Pages
+
+1. Replace all bracketed placeholders across `index.html`, `privacy-policy.html`, `terms.html`, and `README.md`:
+   - `[CHROME_WEB_STORE_URL]`
+   - `[SUPPORT_EMAIL]`
+   - `[TRIAL_DAYS]` (e.g., `7`)
+   - `[GITHUB_USERNAME]`
+   - `[EFFECTIVE_DATE]` (e.g., `December 17, 2026`)
+2. Push all files inside this folder directly to the root of a public GitHub repository named `pixswoop`.
+3. Open **Settings → Pages** in GitHub, choose **Deploy from a branch** (`main` / `/(root)`), and save.

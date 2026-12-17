@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | PixSwoop</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/icon32.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="./icons/icon128.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.14), transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.14), transparent 40%),
+        #0b1120;
+      color: #f8fafc;
+    }
+    .card {
+      max-width: 460px;
+      width: 100%;
+      background: #131b2e;
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(2, 6, 23, 0.65);
+    }
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      margin-bottom: 16px;
+    }
+    .code {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1;
+      background: linear-gradient(95deg, #22d3ee, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 1.35rem; margin-bottom: 10px; }
+    p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 24px; line-height: 1.55; }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #22d3ee 0%, #3b82f6 45%, #a855f7 100%);
+      color: #08101e;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 11px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="./icons/icon128.png" alt="PixSwoop logo" />
+    <div class="code">404</div>
+    <h1>Page Not Found</h1>
+    <p>The page you are looking for does not exist or may have moved. Head back to the PixSwoop home page.</p>
+    <a class="btn" href="./index.html">Back to PixSwoop Home</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PixSwoop</title>
+  <meta name="description" content="Privacy Policy for the PixSwoop Chrome extension. All image, PDF, and file OCR runs 100% locally in your browser with zero uploads of captured images or copied text." />
+  <meta name="theme-color" content="#0f172a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Privacy Policy — PixSwoop" />
+  <meta property="og:description" content="PixSwoop processes all images and files locally in your browser. Zero captured text or images are transmitted or stored." />
+  <meta property="og:image" content="./icons/icon128.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/icon32.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="./icons/icon128.png" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #131b2e;
+      --text: #f8fafc;
+      --text-soft: #cbd5e1;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.18);
+      --cyan: #22d3ee;
+      --green: #34d399;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.1), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 20px 56px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 7px; }
+    .back-link {
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 7px 13px;
+      border-radius: 9px;
+    }
+    .back-link:hover { background: rgba(34, 211, 238, 0.1); }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    h2 { font-size: 1.15rem; color: var(--cyan); margin: 24px 0 8px; }
+    p, li { color: var(--text-soft); font-size: 0.96rem; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .callout {
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      border-left: 4px solid var(--green);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: #d1fae5;
+      font-size: 0.94rem;
+      margin: 16px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: #0b1120;
+      border: 1px solid var(--border);
+      padding: 2px 5px;
+      border-radius: 5px;
+      color: var(--cyan);
+    }
+    a.inline { color: var(--cyan); }
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="./index.html">
+        <img src="./icons/icon128.png" alt="PixSwoop logo" />
+        <span>PixSwoop</span>
+      </a>
+      <a class="back-link" href="./index.html">&larr; Back to Home</a>
+    </header>
+
+    <main>
+      <h1>Privacy Policy — PixSwoop</h1>
+      <p class="meta">Effective Date: [EFFECTIVE_DATE] &bull; Contact: <a class="inline" href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a></p>
+
+      <div class="callout">
+        <strong>Zero Content Upload Guarantee:</strong> All OCR processing, screenshot cropping, and PDF/file reading run <strong>100% locally inside your browser</strong>. Zero copied text, images, files, or browsing history are ever collected, transmitted, or stored on any external server.
+      </div>
+
+      <h2>1. Local-Only Extraction &amp; Storage</h2>
+      <p>PixSwoop processes all visual regions and local documents directly on your device using bundled WebAssembly libraries:</p>
+      <ul>
+        <li>Extracted text saved in <code>RECENT OCR COPIES</code>, per-site saved region coordinates, OCR language/engine settings, and theme preferences remain solely inside your browser's local storage (<code>chrome.storage.local</code>) and your operating system clipboard.</li>
+        <li>You retain full control and can edit or permanently delete any stored snippet at any time using the <strong>Del</strong> or <strong>Clear All</strong> controls.</li>
+      </ul>
+
+      <h2>2. Registration, Free Trial &amp; License Verification Data</h2>
+      <p>PixSwoop includes a [TRIAL_DAYS]-day free trial that works offline out of the box. For optional paid licensing and aggregate product health metrics, limited non-content data is transmitted strictly over <strong>HTTPS</strong>:</p>
+      <ul>
+        <li><strong>Anonymous Installation ID (<code>clientId</code>):</strong> Generated locally as a random UUIDv4 using <code>crypto.randomUUID()</code>. It contains no name, email, browsing history, or personal identifiers.</li>
+        <li><strong>License Verification:</strong> When activating or periodically re-validating a paid license key, PixSwoop sends only the license key string, <code>clientId</code>, and extension version over HTTPS to validate license status.</li>
+        <li><strong>Aggregate Telemetry:</strong> Installation registration and periodic heartbeat pings send only <code>clientId</code>, extension version, timestamp, and non-content action counters (copy/delete/OCR counts). No document names, URLs, images, or copied text are ever included.</li>
+      </ul>
+
+      <h2>3. Browser Permissions &amp; Least-Privilege Access</h2>
+      <p>PixSwoop requests only minimal Manifest V3 permissions needed when actively triggered by you:</p>
+      <ul>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: Activated solely when you click to select a region on the current tab (no broad background access to all websites).</li>
+        <li><code>offscreen</code> &amp; <code>clipboardWrite</code>: Runs bundled OCR workers locally in isolation and writes your extracted text to the clipboard.</li>
+        <li><code>storage</code> &amp; <code>alarms</code>: Persists local history/settings and triggers periodic HTTPS license re-checks and anonymous heartbeats.</li>
+        <li><strong>Local <code>file://</code> URLs (User Controlled):</strong> Accessing downloaded files directly via overlay requires you to explicitly enable <em>Allow access to file URLs</em> inside <code>chrome://extensions</code>.</li>
+      </ul>
+
+      <h2>4. Third-Party Sharing &amp; Contact</h2>
+      <p>We never sell, rent, or share user data with advertisers or data brokers. If you have privacy questions or requests, email us at <a class="inline" href="mailto:[SUPPORT_EMAIL]">[SUPPORT_EMAIL]</a>.</p>
+    </main>
+
+    <footer>
+      &copy; 2026 PixSwoop &bull; <a class="inline" href="./index.html">Home</a> &bull; <a class="inline" href="./terms.html">Terms of Service</a>
+    </footer>
+  </div>
+</body>
+</html>
